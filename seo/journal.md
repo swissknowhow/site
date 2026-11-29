@@ -539,3 +539,25 @@
 **Actions humaines requises**
 - Stadtentwicklung Winterthur : nouvelle page à trouver sur stadt.winterthur.ch.
 - Toujours en attente : mentions sociétés radiées / en liquidation / rachetées (tableau du 24.11 + Roubaty, S+M Architectes) ; liens AFRY, COHERENT, Posalux, préfectures, Inselspital HNO, OsiriX, EHC, IFFP, HIV Biel-Seeland, UNIL/UNIGE, vd.ch (6) ; `noindex` + canonical sur les redirections ; redirection comconsulting.ch.
+
+## 2026-11-29
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis. Pas de nouveau commit ni de changement de consignes depuis hier.
+- Audit SEO : inchangé (0 doublon, titres > 70 car. 361, descriptions < 70 car. 24).
+- comconsulting.ch : toujours la page « en construction » d'OVH.
+
+**Correction faite (tools/build.mjs)**
+- `<title>` des trois pages de liste principales, jusqu'ici génériques : « Annuaire des entreprises » → « Annuaire des entreprises suisses » ; « Articles & interviews » → « Articles & interviews sur les entreprises suisses » ; « Magazines PDF » → « Magazines à télécharger en PDF ». Les h1 affichés ne changent pas. 3 pages régénérées, seules `<title>` / `og:title` changent.
+
+**Rotation sites d'entreprises** (653 liens ; 30 fiches de `technical-watchmaker-show` à `turbomach`)
+- En panne :
+  - turbomach (Riazzino) : www.turbomach.com → domaine inexistant. Zefix : Turbomach SA **renommée** Solar Turbines Switzerland Sagl, Locarno, CHE-103.219.593, **active** (anciens noms : Tuma Turbomach SA, Turbomach SA).
+- Non vérifiables : timcal, tornier (erreur TLS du proxy), tiefbauamt-stadt-bern (redirection 301 puis délai ; bern.ch refuse les requêtes HEAD), transn (403).
+- OK (200) : les 25 autres.
+- Reprise au prochain passage : première fiche après `turbomach`.
+
+**Actions humaines requises**
+- Turbomach → Solar Turbines Switzerland Sagl (renommage) : mettre à jour le lien et éventuellement la mention.
+- Toujours en attente : mentions sociétés radiées / en liquidation / rachetées (tableau du 24.11 + Roubaty, S+M Architectes) ; liens AFRY, COHERENT, Posalux, Stadtentwicklung Winterthur, préfectures, Inselspital HNO, OsiriX, EHC, IFFP, HIV Biel-Seeland, UNIL/UNIGE, vd.ch (6) ; `noindex` + canonical sur les redirections ; redirection comconsulting.ch.

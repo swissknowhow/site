@@ -509,7 +509,7 @@ function pageCompanies() {
   <div class="grid grid-4" data-list>${companies.map((c) => companyCard(c, r)).join('')}</div>
   <p class="empty" data-empty hidden>Aucune entreprise ne correspond à ces critères.</p>
 </section>`;
-  write('entreprises/index.html', layout({ depth: 1, title: 'Annuaire des entreprises', description: `Annuaire de ${companies.length} entreprises suisses présentées dans Swiss Knowhow : coordonnées, secteurs, articles.`, active: 'entreprises/', body }));
+  write('entreprises/index.html', layout({ depth: 1, title: 'Annuaire des entreprises suisses', description: `Annuaire de ${companies.length} entreprises suisses présentées dans Swiss Knowhow : coordonnées, secteurs, articles.`, active: 'entreprises/', body }));
 }
 
 // Description de repli d'une fiche sans article complet : uniquement des faits déjà affichés sur la fiche
@@ -601,7 +601,7 @@ function pageArticles() {
   <div class="grid grid-3" data-list>${list.map((a) => articleCard(a, r)).join('')}</div>
   <p class="empty" data-empty hidden>Aucun article ne correspond à ces critères.</p>
 </section>`;
-  write('articles/index.html', layout({ depth: 1, title: 'Articles & interviews', description: `${list.length} articles, interviews et publireportages Swiss Knowhow sur les entreprises suisses, à filtrer par thème, type et magazine.`, active: 'articles/', body }));
+  write('articles/index.html', layout({ depth: 1, title: 'Articles & interviews sur les entreprises suisses', description: `${list.length} articles, interviews et publireportages Swiss Knowhow sur les entreprises suisses, à filtrer par thème, type et magazine.`, active: 'articles/', body }));
 }
 
 // Meta description d'article : extrait du texte imprimé. Si ce même extrait sert à plusieurs articles (texte republié d'une édition à l'autre),
@@ -746,7 +746,7 @@ function pageMagazines() {
   <div class="mag-grid" data-list>${magazines.map((m) => magCard(m, r)).join('')}</div>
   <p class="empty" data-empty hidden>Aucun magazine.</p>
 </section>`;
-  write('magazines/index.html', layout({ depth: 1, title: 'Magazines PDF', description: `Téléchargez les ${magazines.length} éditions PDF de Swiss Knowhow : horlogerie, économie régionale, collectivités, santé, énergie, grands travaux.`, active: 'magazines/', body }));
+  write('magazines/index.html', layout({ depth: 1, title: 'Magazines à télécharger en PDF', description: `Téléchargez les ${magazines.length} éditions PDF de Swiss Knowhow : horlogerie, économie régionale, collectivités, santé, énergie, grands travaux.`, active: 'magazines/', body }));
 }
 
 function pageMagazine(m) {
