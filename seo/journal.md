@@ -561,3 +561,29 @@
 **Actions humaines requises**
 - Turbomach → Solar Turbines Switzerland Sagl (renommage) : mettre à jour le lien et éventuellement la mention.
 - Toujours en attente : mentions sociétés radiées / en liquidation / rachetées (tableau du 24.11 + Roubaty, S+M Architectes) ; liens AFRY, COHERENT, Posalux, Stadtentwicklung Winterthur, préfectures, Inselspital HNO, OsiriX, EHC, IFFP, HIV Biel-Seeland, UNIL/UNIGE, vd.ch (6) ; `noindex` + canonical sur les redirections ; redirection comconsulting.ch.
+
+## 2026-11-30
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis. Pas de nouveau commit ni de changement de consignes depuis hier.
+- Audit SEO : inchangé (0 doublon, titres > 70 car. 361, descriptions < 70 car. 24).
+- Contrôles techniques supplémentaires, tous corrects : une URL inexistante renvoie un vrai 404 ; http → https, www → sans www et URL sans barre finale → avec barre finale en 301 ; `<html lang="fr">` partout, et les 237 articles en allemand ou en italien déclarent leur langue sur le bloc de texte.
+- comconsulting.ch : toujours la page « en construction » d'OVH.
+
+**Correction faite**
+- Aucune. Les points restants ne sont pas améliorables en autonomie : les 361 titres longs sont de vrais titres d'articles (les couper retirerait des mots-clés sans gain) ; les 24 descriptions courtes viennent de textes imprimés très brefs (annonces) ou de noms courts, qu'il est interdit d'allonger par réécriture. Seul le journal est commité, conformément aux consignes.
+
+**Rotation sites d'entreprises** (653 liens ; 30 fiches de `ufficio-sviluppo-economico-ticino` à `volkswirtschaftsdirektion-kanton-bern`)
+- En panne :
+  - veltigroup (Lausanne) : www.veltigroup.com → domaine inexistant. Zefix : Veltigroup SA (CHE-237.221.594) et Veltigroup Consulting SA, **radiées le 06.06.2016 après reprise par Swisscom (Schweiz) AG** (CHE-101.654.423, active).
+  - volkswirtschaftsdirektion-kanton-bern : www.vol.be.ch → domaine inexistant (la direction est devenue la WEU, Wirtschafts-, Energie- und Umweltdirektion, fait connu non vérifié ici). Administration, pas de recherche Zefix.
+- Non vérifiables : universite-de-geneve-faculte-de-medecine, vigier-beton-seeland-jura (erreur TLS du proxy), ufficio-sviluppo-economico-ticino et unitec (403), ugo-bassi (503).
+- OK (200) : les 23 autres.
+- Reprise au prochain passage : première fiche après `volkswirtschaftsdirektion-kanton-bern`.
+
+**Actions humaines requises**
+- Veltigroup : reprise par Swisscom en 2016, à ajouter au tableau des mentions (« aujourd'hui : Swisscom »).
+- Volkswirtschaftsdirektion Bern : nouveau lien à trouver (site du canton de Berne).
+- Toujours en attente : mentions sociétés radiées / en liquidation / rachetées ; liens Turbomach (Solar Turbines), AFRY, COHERENT, Posalux, Stadtentwicklung Winterthur, préfectures, Inselspital HNO, OsiriX, EHC, IFFP, HIV Biel-Seeland, UNIL/UNIGE, vd.ch (6) ; `noindex` + canonical sur les redirections ; redirection comconsulting.ch.
+- Point du 3 décembre (rappel dans l'agenda) : relever le nombre de pages indexées dans la Search Console, filtré sur sitemap.xml.
