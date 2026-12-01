@@ -587,3 +587,35 @@
 - Volkswirtschaftsdirektion Bern : nouveau lien à trouver (site du canton de Berne).
 - Toujours en attente : mentions sociétés radiées / en liquidation / rachetées ; liens Turbomach (Solar Turbines), AFRY, COHERENT, Posalux, Stadtentwicklung Winterthur, préfectures, Inselspital HNO, OsiriX, EHC, IFFP, HIV Biel-Seeland, UNIL/UNIGE, vd.ch (6) ; `noindex` + canonical sur les redirections ; redirection comconsulting.ch.
 - Point du 3 décembre (rappel dans l'agenda) : relever le nombre de pages indexées dans la Search Console, filtré sur sitemap.xml.
+
+## 2026-12-01
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis. Pas de nouveau commit ni de changement de consignes depuis hier.
+- Audit SEO : inchangé (0 doublon, titres > 70 car. 361, descriptions < 70 car. 24).
+- comconsulting.ch : toujours la page « en construction » d'OVH.
+
+**Correction faite**
+- Aucune (même constat qu'hier : les points restants relèvent du contenu imprimé, hors autonomie). Seul le journal est commité.
+
+**Rotation sites d'entreprises** (653 liens ; 24 dernières fiches, de `volkswirtschaftsdirektion-kanton-zurich` à `zurich-assurances-agence-fribourg`) — **fin du premier tour complet**
+- En panne :
+  - wag-watches-art-gallery (Genève) : www.wag-geneva.org → domaine inexistant. Zefix : aucune entité « Watches Art Gallery » (structure probablement non inscrite ou sous un autre nom).
+  - wonderware (Morges) : www.wonderware.fr/de → 404 (www.wonderware.fr aussi). Zefix : aucune « Wonderware SA » ; la marque Wonderware a été reprise par AVEVA (fait connu, non vérifié ici).
+- Non vérifiables : volkswirtschaftsdirektion-kanton-zurich (vd.zh.ch, erreur TLS du proxy), wvo-oberaargau (erreur TLS).
+- OK (200) : les 20 autres.
+- Prochain passage : reprise au début de la liste (`2b8`), deuxième tour.
+
+**Bilan du premier tour (13.11 → 01.12, 653 liens)**
+- Environ 45 liens en panne réelle (404/410 ou domaine inexistant), dont :
+  - sociétés radiées ou en liquidation/faillite : ~20 (voir tableau du 24.11, + Roubaty, S+M Architectes, Veltigroup) ;
+  - sociétés renommées ou reprises, toujours actives : ITPC→SoftwareOne, Hestia→Swissroc, HASTAG→JURA Materials, Pöyry→AFRY, Rofin-Lasag→COHERENT, Turbomach→Solar Turbines, Veltigroup→Swisscom, École Minerva (rachetée) ;
+  - sociétés actives au site disparu : Placor (mention posée), My Private Care, BCP Tourbillons ;
+  - pages d'institutions publiques déplacées : ~15 (vd.ch ×6, UNIL, UNIGE, Inselspital, IFFP, préfectures, Bern, Winterthur…).
+- Environ 15 % des liens « non vérifiables » depuis la session (TLS/403 du proxy) : à contrôler depuis un navigateur.
+
+**Actions humaines requises**
+- Valider les mentions pour les sociétés radiées, en liquidation ou reprises (une seule décision suffit pour tout traiter d'un coup).
+- Mettre à jour les liens des sociétés renommées et des institutions publiques (liste ci-dessus).
+- Jeudi 3 décembre : point Search Console (rappel dans l'agenda).
