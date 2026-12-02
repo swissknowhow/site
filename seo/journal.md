@@ -619,3 +619,27 @@
 - Valider les mentions pour les sociétés radiées, en liquidation ou reprises (une seule décision suffit pour tout traiter d'un coup).
 - Mettre à jour les liens des sociétés renommées et des institutions publiques (liste ci-dessus).
 - Jeudi 3 décembre : point Search Console (rappel dans l'agenda).
+
+## 2026-12-02
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis. Pas de nouveau commit ni de changement de consignes depuis hier.
+- Audit SEO : inchangé (0 doublon, titres > 70 car. 361, descriptions < 70 car. 24).
+- comconsulting.ch : toujours la page « en construction » d'OVH.
+
+**Correction faite**
+- Aucune (points restants hors autonomie, cf. 30.11). Seul le journal est commité.
+
+**Rotation sites d'entreprises — 2e tour** (653 liens ; 30 premières fiches, de `2b8` à `amt-fuer-staedtebau-winterthur`)
+- En panne :
+  - adax : page www.adax.ch/fr/adax.html → 404, mais adax.ch répond 200 (page déplacée ; non vérifiable au 1er tour).
+- Constat registre sur un site non vérifiable : alpiq-intec-ticino (Rivera) — Zefix : « Alpiq InTec Ticino SA », Lugano, CHE-105.894.179, **radiée le 06.01.2017 après reprise par Equans Switzerland AG** (CHE-105.839.074, active).
+- Non vérifiables (TLS/proxy, 403 ou 502) : a-a-z-emplois, agosi-allgemeine-suisse, amt-fuer-staedtebau-winterthur, 2b8 (403), adhezion (403), aee-suisse (403), altair-consulting (403), alexion-pharma-international (www.alxn.com en 502 ; alexion.com répond 200 : lien à mettre à jour, Alexion fait aujourd'hui partie d'AstraZeneca, fait connu non vérifié ici).
+- OK (200) : les 18 autres (dont abarthel et agg-bern, retirés ou corrigés par l'éditeur depuis le 1er tour).
+- Reprise au prochain passage : première fiche après `amt-fuer-staedtebau-winterthur`.
+
+**Actions humaines requises**
+- Liens à mettre à jour : Adax (https://adax.ch/), Alexion (https://alexion.com/), Alpiq InTec Ticino (reprise par Equans, mention à ajouter).
+- Demain 3 décembre : point Search Console (rappel dans l'agenda).
+- Toujours en attente : mentions sociétés radiées / en liquidation / reprises ; liens des sociétés renommées et des institutions publiques ; `noindex` + canonical sur les redirections ; redirection comconsulting.ch.
