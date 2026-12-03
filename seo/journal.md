@@ -643,3 +643,24 @@
 - Liens à mettre à jour : Adax (https://adax.ch/), Alexion (https://alexion.com/), Alpiq InTec Ticino (reprise par Equans, mention à ajouter).
 - Demain 3 décembre : point Search Console (rappel dans l'agenda).
 - Toujours en attente : mentions sociétés radiées / en liquidation / reprises ; liens des sociétés renommées et des institutions publiques ; `noindex` + canonical sur les redirections ; redirection comconsulting.ch.
+
+## 2026-12-03
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis. Pas de nouveau commit ni de changement de consignes depuis hier.
+- Audit SEO : inchangé (0 doublon, titres > 70 car. 361, descriptions < 70 car. 24).
+- comconsulting.ch : toujours la page « en construction » d'OVH.
+
+**Correction faite**
+- Aucune (points restants hors autonomie). Seul le journal est commité.
+
+**Rotation sites d'entreprises — 2e tour** (30 fiches de `anastasi-ingegneria` à `ba-consulting`)
+- En panne : ba-consulting (www.architectes.ch/baconsulting → 404), déjà signalé le 12.11 (B.A. Consulting SA, Crissier, active selon Zefix ; lien à remplacer).
+- Non vérifiables : apex-tool-switzerland, atmos-medical (erreur TLS du proxy), annax-schweiz (403).
+- OK (200) : les 26 autres (amélioration par rapport au 1er tour : apiah, aqc, arcam, archi-sa, astuto répondent désormais).
+- Reprise au prochain passage : première fiche après `ba-consulting`.
+
+**Actions humaines requises**
+- Aujourd'hui : point Search Console prévu (rappel 9 h). Relever le nombre de pages indexées, filtré sur sitemap.xml, et exporter « Explorée, actuellement non indexée » si le chiffre reste bas.
+- Toujours en attente : mentions sociétés radiées / en liquidation / reprises ; liens Adax, Alexion, BA Consulting et ceux des sociétés renommées et institutions publiques ; `noindex` + canonical sur les redirections ; redirection comconsulting.ch.
