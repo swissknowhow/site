@@ -664,3 +664,24 @@
 **Actions humaines requises**
 - Aujourd'hui : point Search Console prévu (rappel 9 h). Relever le nombre de pages indexées, filtré sur sitemap.xml, et exporter « Explorée, actuellement non indexée » si le chiffre reste bas.
 - Toujours en attente : mentions sociétés radiées / en liquidation / reprises ; liens Adax, Alexion, BA Consulting et ceux des sociétés renommées et institutions publiques ; `noindex` + canonical sur les redirections ; redirection comconsulting.ch.
+
+## 2026-12-04
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis. Pas de nouveau commit ni de changement de consignes depuis hier.
+- Audit SEO : inchangé (0 doublon, titres > 70 car. 361, descriptions < 70 car. 24).
+- comconsulting.ch : toujours la page « en construction » d'OVH.
+
+**Correction faite**
+- Aucune (points restants hors autonomie). Seul le journal est commité.
+
+**Rotation sites d'entreprises — 2e tour** (30 fiches de `balmelli` à `bovard`)
+- En panne : bcp-tourbillons (www.bcpsa.ch, domaine inexistant), déjà signalé le 12.11 ; société active au registre, site à retrouver.
+- Non vérifiables : bates, bernasconi-e-forrer, bbp, bm-entreprise-du-batiment (TLS/proxy), baselworld et bergauer (403).
+- OK (200) : les 23 autres.
+- Reprise au prochain passage : première fiche après `bovard`.
+
+**Actions humaines requises**
+- Point Search Console du 3.12 : chiffres pas encore transmis (nombre de pages indexées filtré sur sitemap.xml).
+- Toujours en attente : mentions sociétés radiées / en liquidation / reprises ; liens BCP Tourbillons, Adax, Alexion, BA Consulting et ceux des sociétés renommées et institutions publiques ; `noindex` + canonical sur les redirections ; redirection comconsulting.ch.
