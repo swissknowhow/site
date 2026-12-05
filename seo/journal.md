@@ -685,3 +685,24 @@
 **Actions humaines requises**
 - Point Search Console du 3.12 : chiffres pas encore transmis (nombre de pages indexées filtré sur sitemap.xml).
 - Toujours en attente : mentions sociétés radiées / en liquidation / reprises ; liens BCP Tourbillons, Adax, Alexion, BA Consulting et ceux des sociétés renommées et institutions publiques ; `noindex` + canonical sur les redirections ; redirection comconsulting.ch.
+
+## 2026-12-05
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis. Pas de nouveau commit ni de changement de consignes depuis hier.
+- Audit SEO : inchangé (0 doublon, titres > 70 car. 361, descriptions < 70 car. 24).
+- comconsulting.ch : toujours la page « en construction » d'OVH.
+
+**Correction faite**
+- Aucune (points restants hors autonomie). Seul le journal est commité.
+
+**Rotation sites d'entreprises — 2e tour** (30 fiches de `bp-conseils` à `cff-infrastructure-region-sud`)
+- En panne, tous déjà signalés au 1er tour (13.11) et toujours non corrigés : bp-conseils (radiée 2024), centre-laser-victor-hugo, canton-de-vaud-affaires-exterieures, ceff-industrie, cett-heig-vd.
+- Non vérifiables : bryek-horlogerie, casabat, brain-and-behaviour-laboratory, brasport (TLS/proxy), celio-costruzioni (500), cff-infrastructure-region-sud (403).
+- OK (200) : les 19 autres.
+- Reprise au prochain passage : première fiche après `cff-infrastructure-region-sud`.
+
+**Actions humaines requises**
+- Le 2e tour ne fait que retrouver les liens déjà signalés : aucune correction de fiche n'a été faite depuis le 24.11. Tant que la règle pour les sociétés radiées/reprises et la mise à jour des liens ne sont pas décidées, la rotation n'apporte plus d'information nouvelle. Proposition : passer la rotation à 30 sites **par semaine** au lieu de par jour, ou la suspendre jusqu'à décision.
+- Point Search Console du 3.12 : chiffres toujours attendus.
