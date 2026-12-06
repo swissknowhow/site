@@ -706,3 +706,23 @@
 **Actions humaines requises**
 - Le 2e tour ne fait que retrouver les liens déjà signalés : aucune correction de fiche n'a été faite depuis le 24.11. Tant que la règle pour les sociétés radiées/reprises et la mise à jour des liens ne sont pas décidées, la rotation n'apporte plus d'information nouvelle. Proposition : passer la rotation à 30 sites **par semaine** au lieu de par jour, ou la suspendre jusqu'à décision.
 - Point Search Console du 3.12 : chiffres toujours attendus.
+
+## 2026-12-06
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis. Pas de nouveau commit ni de changement de consignes depuis hier.
+- Audit SEO : inchangé (0 doublon, titres > 70 car. 361, descriptions < 70 car. 24).
+- comconsulting.ch : toujours la page « en construction » d'OVH.
+
+**Correction faite**
+- Aucune (points restants hors autonomie). Seul le journal est commité.
+
+**Rotation sites d'entreprises — 2e tour** (30 fiches de `cff-leman-2030` à `concept-cnc-design`)
+- En panne : aucune.
+- Non vérifiables : cifom, citroen-suisse-geneve (erreur TLS du proxy), cff-leman-2030 (403, sbb.ch).
+- OK (200) : les 27 autres (dont cinelec, engie et la plupart des sites non vérifiables au 1er tour).
+- Reprise au prochain passage : première fiche après `concept-cnc-design`.
+
+**Actions humaines requises**
+- Inchangées (cf. 05.12) : décision sur les mentions des sociétés radiées / reprises, mise à jour des liens signalés, chiffres Search Console du 3.12, éventuelle réduction de la rotation à 30 sites par semaine (à inscrire dans seo/AGENT.md si validée).
