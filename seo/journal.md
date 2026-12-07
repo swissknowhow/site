@@ -726,3 +726,23 @@
 
 **Actions humaines requises**
 - Inchangées (cf. 05.12) : décision sur les mentions des sociétés radiées / reprises, mise à jour des liens signalés, chiffres Search Console du 3.12, éventuelle réduction de la rotation à 30 sites par semaine (à inscrire dans seo/AGENT.md si validée).
+
+## 2026-12-07
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 19 × 200, 1 × 503 ; contre-vérification sur 60 autres URL : 60 × 200 → 503 passager de GitHub Pages, pas de problème durable.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis. Pas de nouveau commit ni de changement de consignes depuis hier.
+- Audit SEO : inchangé (0 doublon, titres > 70 car. 361, descriptions < 70 car. 24).
+- comconsulting.ch : toujours la page « en construction » d'OVH.
+
+**Correction faite**
+- Aucune (points restants hors autonomie). Seul le journal est commité.
+
+**Rotation sites d'entreprises — 2e tour** (30 fiches de `concepto-watch-factory` à `departement-chemie-universitat-basel`)
+- En panne : aucune nouvelle (darwin-airline : 406, société en liquidation, déjà signalée).
+- Non vérifiables (erreur TLS/proxy, comme au 1er tour) : cronal, d-tec-dubois, cyberis, cornu-cie, corum, ctm-centre-de-technologies-microtechniques, demhosa. Ces 7 sites échouent depuis la session aux deux tours : à contrôler une fois depuis un navigateur.
+- OK (200) : les 22 autres.
+- Reprise au prochain passage : première fiche après `departement-chemie-universitat-basel`.
+
+**Actions humaines requises**
+- Inchangées (cf. 05.12).
