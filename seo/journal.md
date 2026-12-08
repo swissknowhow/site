@@ -766,3 +766,9 @@
 
 **Actions humaines requises**
 - Inchangées (cf. 05.12). Aucune nouvelle panne : le 2e tour confirme les mêmes ~45 liens à traiter.
+
+### 2026-12-08 (suite) — Point Search Console (capture de l'éditeur, données au 04.12.2026)
+- **Dans l'index : 2 040 pages** (contre 50 le 09.11, toutes d'anciennes URL WordPress) ; **non indexées : 98** (9 motifs), contre 1 313. La quasi-totalité du nouveau site est indexée, environ 3 semaines après la soumission du sitemap (12.11).
+- Le diagnostic « qualité perçue / pages trop pauvres » envisagé le 12.11 est écarté : c'était bien la jeunesse du site. L'enrichissement des fiches et la canonical sur les articles republiés ne sont plus prioritaires.
+- Le rapport « Fils d'Ariane » apparaît dans Améliorations : le JSON-LD BreadcrumbList ajouté le 17.11 est reconnu par Google.
+- Prochaine étape : rapport Performances (impressions, clics, requêtes), puis liens entrants.
