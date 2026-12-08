@@ -779,3 +779,8 @@
 - Creux nets le week-end (audience professionnelle). Mobile 46 % des clics, position meilleure sur mobile (11,8) que sur ordinateur (14,7).
 - Aucune apparence enrichie encore comptabilisée (le fil d'Ariane est reconnu mais pas encore affiché).
 - Manquent les onglets Requêtes et Pages pour identifier les pages proches de la 1re page.
+- Détail (onglets Requêtes, Pages, Pays) :
+  - Requêtes : essentiellement des **noms d'entreprises** (dm surfaces, bdl5, seca fribourg, stila sa, cronal…). Impressions des 1 000 premières requêtes par position : 1-3 : 22 ; **4-10 : 21 446** ; 11-20 : 5 626 ; > 20 : 7 093. Les fiches sont donc déjà en 1re page sur le nom des sociétés, mais presque jamais dans le top 3.
+  - Requêtes génériques (« sous-traitant horloger suisse », « sous-traitance horlogère », « prototypage horloger », « décoration horlogère »…) : quelques centaines d'impressions chacune mais en position 30 à 70, 0 clic. Les pages de thèmes ne captent que 2 525 impressions et 3 clics.
+  - Pages : fiches entreprises 285 clics / 46,7 k impressions ; articles 305 clics / 31,1 k ; PDF 11 clics. /articles/ en position 19 (1 679 impressions).
+  - Pays : Suisse 67 % des clics, France 19 %.
