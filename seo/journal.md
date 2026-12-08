@@ -746,3 +746,23 @@
 
 **Actions humaines requises**
 - Inchangées (cf. 05.12).
+
+## 2026-12-08
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis. Pas de nouveau commit ni de changement de consignes depuis hier.
+- Audit SEO : inchangé (0 doublon, titres > 70 car. 361, descriptions < 70 car. 24).
+- comconsulting.ch : toujours la page « en construction » d'OVH.
+
+**Correction faite**
+- Aucune (points restants hors autonomie). Seul le journal est commité.
+
+**Rotation sites d'entreprises — 2e tour** (30 fiches de `departement-de-medecine-genetique-et-developpement-unige` à `eichenberger-futuretech`)
+- En panne, tous déjà signalés au 1er tour (16-17.11) et non corrigés : medgen.unige.ch (domaine inexistant), ecole-francaise-de-berne (domaine inexistant, association radiée 2013), eichenberger-futuretech (radiée 2019), departement-de-physiologie-unil, departement-economie-sport-vaud, dgmr-vaud (pages déplacées).
+- Non vérifiables : dhvj (403), dssa-dumont-schneider (500), dm-surfaces (503).
+- OK (200) : les 21 autres.
+- Reprise au prochain passage : première fiche après `eichenberger-futuretech`.
+
+**Actions humaines requises**
+- Inchangées (cf. 05.12). Aucune nouvelle panne : le 2e tour confirme les mêmes ~45 liens à traiter.
