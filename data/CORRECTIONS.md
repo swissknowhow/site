@@ -44,3 +44,10 @@ Coquilles du magazine imprimé ou de l'extraction, corrigées par recoupement (a
 
 ## 2026-11-24 – Placor SA
 - **Placor SA** (CHE-102.281.106, Laténa) : site www.placor.ch disparu (domaine inexistant) et numéro de téléphone attribué à une autre personne (constat de l'éditeur). Toujours inscrite comme active au registre du commerce (dernière publication FOSC 13.02.2025 : changement de commune). Lien du site retiré, mention « coordonnées plus valides » ajoutée sur la fiche ; coordonnées du magazine conservées.
+
+## 2026-12-08 – Sociétés radiées, reprises ou en liquidation (validé par l'éditeur)
+Source : Zefix / FOSC, vérifié les 24.11-30.11.2026 (détail dans seo/journal.md). Mention ajoutée sur la fiche (champ `notice`), lien vers le site disparu retiré ; coordonnées du magazine conservées.
+- Radiées après liquidation ou cessation : BP Conseils (01.03.2024), Eichenberger Futuretech (19.12.2019), Guillod-Günther (09.05.2022), IMH (13.05.2025), Manufacture des Franches-Montagnes (05.09.2019), Lernpädagogisches Zentrum (09.04.2020), GS Time (30.04.2024), New Ambrosetti Technologies (28.11.2014), S+M Architectes (25.03.2026, après faillite).
+- Radiées après fusion ou reprise : ITPC → SoftwareOne AG (04.02.2022) ; Hestia Constructions → Swissroc Construction SA (29.06.2022) ; HASTAG (Zürich) → JURA Materials Kies & Beton AG (20.06.2012) ; Veltigroup → Swisscom (Schweiz) AG (06.06.2016) ; Alpiq InTec Ticino → aujourd'hui Equans Switzerland AG (06.01.2017).
+- En liquidation ou en faillite : Darwin Airline (lien conservé : site non vérifiable, pas forcément mort), GEMS World Academy (faillite 14.12.2023), Jakob Stiefel GmbH, S. Roubaty SA (dissolution 16.12.2025).
+- Non traitées faute de certitude : École française de Berne (seule l'association est radiée, l'école peut être exploitée par une autre entité), J.P. Müller AG, Le futur du cadran, Minnovarc, Centre Laser Victor Hugo (introuvables au registre).

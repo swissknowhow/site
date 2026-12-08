@@ -2864,11 +2864,12 @@
       "country": "Suisse",
       "phone": "+41 (0)32 910 25 25",
       "email": "",
-      "website": "www.guillod-gunther.com",
+      "website": "",
       "contacts": [],
       "page": "60-61",
       "pdfPages": [],
-      "advertiserOnly": false
+      "advertiserOnly": false,
+      "notice": "Société radiée du registre du commerce le 09.05.2022, au terme de sa liquidation. Les coordonnées ci-dessous sont celles publiées dans le magazine."
     },
     {
       "slug": "les-artisans-boitiers",
@@ -3812,11 +3813,12 @@
       "country": "Suisse",
       "phone": "+41 (0)32 930 51 51",
       "email": "info@imhsa.ch",
-      "website": "imhsa.ch",
+      "website": "",
       "contacts": [],
       "page": "112",
       "pdfPages": [],
-      "advertiserOnly": false
+      "advertiserOnly": false,
+      "notice": "Société radiée du registre du commerce le 13.05.2025, au terme de sa liquidation. Les coordonnées ci-dessous sont celles publiées dans le magazine."
     },
     {
       "slug": "tci-engineering",

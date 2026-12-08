@@ -2184,7 +2184,7 @@
       "country": "Suisse",
       "phone": "+41 (0)26 424 28 05",
       "email": "roubatysa@roubatysa.ch",
-      "website": "www.roubatysa.ch",
+      "website": "",
       "contacts": [
         {
           "name": "Serge Roubaty",
@@ -2195,7 +2195,8 @@
       "pdfPages": [
         65
       ],
-      "advertiserOnly": false
+      "advertiserOnly": false,
+      "notice": "Société en liquidation selon le registre du commerce (dissolution décidée le 16.12.2025). Les coordonnées ci-dessous sont celles publiées dans le magazine."
     },
     {
       "slug": "transports-mbc",

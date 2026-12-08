@@ -3012,7 +3012,7 @@
       "country": "Suisse",
       "phone": "+41 (0)22 989 44 44",
       "email": "info@veltigroup.com",
-      "website": "www.veltigroup.com",
+      "website": "",
       "contacts": [
         {
           "name": "Nicolas Fulpius",
@@ -3021,7 +3021,8 @@
       ],
       "page": "168-169",
       "pdfPages": [],
-      "advertiserOnly": false
+      "advertiserOnly": false,
+      "notice": "Société radiée du registre du commerce le 06.06.2016, ses activités ayant été reprises par Swisscom (Schweiz) AG. Les coordonnées ci-dessous sont celles publiées dans le magazine."
     },
     {
       "slug": "my-private-care",

@@ -1352,11 +1352,12 @@
       "country": "Suisse",
       "phone": "+41 (0)32 910 25 25",
       "email": "vtronci@guillod-gunther.ch",
-      "website": "www.guillod-gunther.ch",
+      "website": "",
       "contacts": [],
       "page": "16-17",
       "pdfPages": [],
-      "advertiserOnly": false
+      "advertiserOnly": false,
+      "notice": "Société radiée du registre du commerce le 09.05.2022, au terme de sa liquidation. Les coordonnées ci-dessous sont celles publiées dans le magazine."
     },
     {
       "slug": "les-artisans-boitiers",
@@ -1792,7 +1793,7 @@
       "country": "Suisse",
       "phone": "+41 (0)91 871 25 72 / +41 (0)91 871 25 23",
       "email": "gs.time@bluewin.ch",
-      "website": "www.gstime-watches.ch",
+      "website": "",
       "contacts": [
         {
           "name": "Sandro Guzzon",
@@ -1801,7 +1802,8 @@
       ],
       "page": "40",
       "pdfPages": [],
-      "advertiserOnly": false
+      "advertiserOnly": false,
+      "notice": "Société radiée du registre du commerce le 30.04.2024, au terme de sa liquidation. Les coordonnées ci-dessous sont celles publiées dans le magazine."
     },
     {
       "slug": "greub-machines",

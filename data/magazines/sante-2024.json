@@ -1068,7 +1068,7 @@
       "country": "Suisse",
       "phone": "+41 (0)78 892 42 21",
       "email": "",
-      "website": "www.bp-conseils.ch",
+      "website": "",
       "contacts": [
         {
           "name": "Brigitte Philips",
@@ -1080,7 +1080,8 @@
         31
       ],
       "imagePdf": "sante-2024-integral",
-      "advertiserOnly": false
+      "advertiserOnly": false,
+      "notice": "Entreprise radiée du registre du commerce le 01.03.2024 (cessation d'activité). Les coordonnées ci-dessous sont celles publiées dans le magazine."
     },
     {
       "slug": "arthrex-swiss",

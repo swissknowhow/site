@@ -1373,7 +1373,7 @@
       "country": "Suisse",
       "phone": "+41 (0)43 818 67 83",
       "email": "office@itpc.ch",
-      "website": "www.itpc.ch",
+      "website": "",
       "contacts": [
         {
           "name": "Vincenzo Boesch",
@@ -1382,7 +1382,8 @@
       ],
       "page": "46-47",
       "pdfPages": [],
-      "advertiserOnly": false
+      "advertiserOnly": false,
+      "notice": "Société radiée du registre du commerce le 04.02.2022 à la suite de sa fusion avec SoftwareOne AG (Stans). Les coordonnées ci-dessous sont celles publiées dans le magazine."
     },
     {
       "slug": "jakob-stiefel",
@@ -1400,7 +1401,7 @@
       "country": "Suisse",
       "phone": "+41 (0)44 576 01 00",
       "email": "info@jstiefelgmbh.ch",
-      "website": "www.jstiefelgmbh.ch",
+      "website": "",
       "contacts": [
         {
           "name": "Martin Stiefel",
@@ -1409,7 +1410,8 @@
       ],
       "page": "48-49",
       "pdfPages": [],
-      "advertiserOnly": false
+      "advertiserOnly": false,
+      "notice": "Société en liquidation selon le registre du commerce. Les coordonnées ci-dessous sont celles publiées dans le magazine."
     },
     {
       "slug": "klinik-susenberg",
@@ -1456,7 +1458,7 @@
       "country": "Suisse",
       "phone": "+41 (0)44 252 39 00",
       "email": "lpz@lpz-zh.ch",
-      "website": "www.lpz-zh.ch",
+      "website": "",
       "contacts": [
         {
           "name": "Ruth Gisler",
@@ -1469,7 +1471,8 @@
       ],
       "page": "54-57",
       "pdfPages": [],
-      "advertiserOnly": false
+      "advertiserOnly": false,
+      "notice": "Société radiée du registre du commerce le 09.04.2020, au terme de sa liquidation. Les coordonnées ci-dessous sont celles publiées dans le magazine."
     },
     {
       "slug": "luzi",

@@ -2034,7 +2034,7 @@
       "country": "Suisse",
       "phone": "+41 (0)22 827 23 00",
       "email": "",
-      "website": "www.hestia.ch",
+      "website": "",
       "contacts": [
         {
           "name": "Philippe Blanc",
@@ -2043,7 +2043,8 @@
       ],
       "page": "32",
       "pdfPages": [],
-      "advertiserOnly": false
+      "advertiserOnly": false,
+      "notice": "Société radiée du registre du commerce le 29.06.2022 à la suite de sa fusion avec Swissroc Construction SA (Plan-les-Ouates). Les coordonnées ci-dessous sont celles publiées dans le magazine."
     },
     {
       "slug": "partn-air",
@@ -2229,7 +2230,7 @@
       "country": "Suisse",
       "phone": "+41 (0)22 979 32 32",
       "email": "",
-      "website": "www.sm-ge.ch",
+      "website": "",
       "contacts": [
         {
           "name": "Alain Steiner",
@@ -2238,7 +2239,8 @@
       ],
       "page": "40-41",
       "pdfPages": [],
-      "advertiserOnly": false
+      "advertiserOnly": false,
+      "notice": "Société radiée d'office du registre du commerce le 25.03.2026, après clôture de sa faillite. Les coordonnées ci-dessous sont celles publiées dans le magazine."
     },
     {
       "slug": "universite-ouvriere-de-geneve",
