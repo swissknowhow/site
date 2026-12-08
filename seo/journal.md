@@ -772,3 +772,10 @@
 - Le diagnostic « qualité perçue / pages trop pauvres » envisagé le 12.11 est écarté : c'était bien la jeunesse du site. L'enrichissement des fiches et la canonical sur les articles republiés ne sont plus prioritaires.
 - Le rapport « Fils d'Ariane » apparaît dans Améliorations : le JSON-LD BreadcrumbList ajouté le 17.11 est reconnu par Google.
 - Prochaine étape : rapport Performances (impressions, clics, requêtes), puis liens entrants.
+
+### 2026-12-08 (suite) — Performances Search Console (28 jours, 09.11 → 06.12, recherche Web)
+- Total : 623 clics, 87 266 impressions, CTR moyen 0,72 %, position moyenne ~13 (2e page).
+- Par semaine : 105 → 150 → 185 → 183 clics ; 11,9 k → 21,4 k → 26,2 k → 27,8 k impressions (×2,3 en 4 semaines, palier la dernière semaine).
+- Creux nets le week-end (audience professionnelle). Mobile 46 % des clics, position meilleure sur mobile (11,8) que sur ordinateur (14,7).
+- Aucune apparence enrichie encore comptabilisée (le fil d'Ariane est reconnu mais pas encore affiché).
+- Manquent les onglets Requêtes et Pages pour identifier les pages proches de la 1re page.
