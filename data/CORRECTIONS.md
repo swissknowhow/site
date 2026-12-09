@@ -51,3 +51,6 @@ Source : Zefix / FOSC, vérifié les 24.11-30.11.2026 (détail dans seo/journal.
 - Radiées après fusion ou reprise : ITPC → SoftwareOne AG (04.02.2022) ; Hestia Constructions → Swissroc Construction SA (29.06.2022) ; HASTAG (Zürich) → JURA Materials Kies & Beton AG (20.06.2012) ; Veltigroup → Swisscom (Schweiz) AG (06.06.2016) ; Alpiq InTec Ticino → aujourd'hui Equans Switzerland AG (06.01.2017).
 - En liquidation ou en faillite : Darwin Airline (lien conservé : site non vérifiable, pas forcément mort), GEMS World Academy (faillite 14.12.2023), Jakob Stiefel GmbH, S. Roubaty SA (dissolution 16.12.2025).
 - Non traitées faute de certitude : École française de Berne (seule l'association est radiée, l'école peut être exploitée par une autre entité), J.P. Müller AG, Le futur du cadran, Minnovarc, Centre Laser Victor Hugo (introuvables au registre).
+
+## 2026-12-09 – Erma Boécourt SA : nouvelle direction (communiquée par l'éditeur)
+- Interlocuteurs de la fiche : Emilien Vernier, directeur exécutif ; Matthieu Lovis, directeur technique (champ `contactsCurrent`, horlogerie-2019). Les articles imprimés de 2017 et 2019 restent inchangés.

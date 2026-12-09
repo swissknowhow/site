@@ -1979,7 +1979,17 @@
       ],
       "page": "43",
       "pdfPages": [],
-      "advertiserOnly": false
+      "advertiserOnly": false,
+      "contactsCurrent": [
+        {
+          "name": "Emilien Vernier",
+          "role": "Directeur exécutif"
+        },
+        {
+          "name": "Matthieu Lovis",
+          "role": "Directeur technique"
+        }
+      ]
     },
     {
       "slug": "horlyne",

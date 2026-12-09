@@ -161,12 +161,15 @@ for (const m of magazines) {
     if ((c.description || '').length > (t.description || '').length * 1.4 || !t.description) t.description = c.description || t.description;
     t.themes = uniq([...t.themes, ...validThemes(c.themes)]);
     for (const p of c.contacts || []) if (p?.name && !t.contacts.some((x) => fold(x.name) === fold(p.name))) t.contacts.push(p);
+    // Direction actuelle communiquée par l'entreprise : remplace les interlocuteurs parus dans les magazines
+    if (Array.isArray(c.contactsCurrent)) t.contactsCurrent = c.contactsCurrent;
     t.advertiserOnly = t.advertiserOnly && !!c.advertiserOnly;
     t.appearances.push({ magazine: m.slug, page: c.page || '', articles: [] });
     const img = images.companies?.[`${m.slug}:${c.slug}`] || (pageImg(`${m.slug}:${c.slug}`) ? [pageImg(`${m.slug}:${c.slug}`)] : null);
     if (img?.length) t.images = uniq([...(t.images || []), ...img]);
   }
 }
+for (const t of companyMap.values()) if (t.contactsCurrent) t.contacts = t.contactsCurrent;
 // Vraies photos d'abord, pages de magazine reproduites ensuite
 for (const t of companyMap.values()) if (t.images) t.images.sort((x, y) => x.startsWith('assets/pages/') - y.startsWith('assets/pages/'));
 const resolveCompany = (mag, s) => companyAlias.get(`${mag}:${s}`) || (companyMap.has(slugify(s)) ? slugify(s) : null);
