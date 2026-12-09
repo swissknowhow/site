@@ -784,3 +784,25 @@
   - Requêtes génériques (« sous-traitant horloger suisse », « sous-traitance horlogère », « prototypage horloger », « décoration horlogère »…) : quelques centaines d'impressions chacune mais en position 30 à 70, 0 clic. Les pages de thèmes ne captent que 2 525 impressions et 3 clics.
   - Pages : fiches entreprises 285 clics / 46,7 k impressions ; articles 305 clics / 31,1 k ; PDF 11 clics. /articles/ en position 19 (1 679 impressions).
   - Pays : Suisse 67 % des clics, France 19 %.
+
+## 2026-12-09
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis.
+- En ligne : mentions « radiée / reprise / en liquidation » sur 18 fiches (commit du 08.12), vérifié sur /entreprises/itpc/.
+- Audit SEO : inchangé (0 doublon, titres > 70 car. 361, descriptions < 70 car. 24).
+- Textes d'introduction des thèmes : brouillon `seo/intros-themes-brouillon.md` en attente de validation (non publié).
+
+**Correction faite**
+- Aucune (points restants hors autonomie). Seul le journal est commité.
+
+**Rotation sites d'entreprises — 2e tour** (636 liens restants après retrait de 17 liens morts ; 30 fiches de `elex` à `fasmed`)
+- En panne : ensemble-hospitalier-de-la-cote (www.ehc.vd.ch, domaine inexistant), déjà signalé le 17.11 ; nouveau site probable www.ehc-vd.ch.
+- Non vérifiables : endetec-neroxis, engie-services (TLS), fart (www.centovalli.ch, TLS).
+- OK (200) : les 26 autres.
+- Reprise au prochain passage : première fiche après `fasmed`.
+
+**Actions humaines requises**
+- Valider (ou corriger) les textes d'introduction des thèmes.
+- Liens à mettre à jour (sociétés actives) : EHC (www.ehc-vd.ch), Adax, Alexion, OsiriX, AFRY (ex-Pöyry), COHERENT (ex-Rofin-Lasag), Solar Turbines (ex-Turbomach), Posalux, BA Consulting, BCP Tourbillons, My Private Care, institutions publiques (vd.ch ×6, UNIL, UNIGE, Inselspital, IFFP, préfectures, Bern, Winterthur).
