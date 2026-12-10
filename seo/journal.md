@@ -806,3 +806,23 @@
 **Actions humaines requises**
 - Valider (ou corriger) les textes d'introduction des thèmes.
 - Liens à mettre à jour (sociétés actives) : EHC (www.ehc-vd.ch), Adax, Alexion, OsiriX, AFRY (ex-Pöyry), COHERENT (ex-Rofin-Lasag), Solar Turbines (ex-Turbomach), Posalux, BA Consulting, BCP Tourbillons, My Private Care, institutions publiques (vd.ch ×6, UNIL, UNIGE, Inselspital, IFFP, préfectures, Bern, Winterthur).
+
+## 2026-12-10
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- Commit de l'éditeur depuis hier : `b5d4daaf` (Erma Boécourt SA, nouvelle direction). Consignes inchangées.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis.
+- Audit SEO : inchangé (0 doublon, titres > 70 car. 361, descriptions < 70 car. 24).
+
+**Correction faite**
+- Aucune (points restants hors autonomie). Seul le journal est commité.
+
+**Rotation sites d'entreprises — 2e tour** (30 fiches de `fehr-et-cie` à `gerald-badan`)
+- En panne : fondation-osirix (sous-domaine inexistant), déjà signalé le 18.11 ; lien correct probable https://www.osirixfoundation.com/.
+- Non vérifiables : fehr-et-cie, fondation-bartimee, gainerie-moderne, gastromer, gaznat, genevaccord, gerald-badan (« connection reset » du proxy de la session sur ces hôtes, même après nouvel essai ; incident côté session, pas côté sites — Gaznat, par exemple, est un grand opérateur gazier), frigaz (DNS), fratelli-censi et ferring (403).
+- OK (200) : les 20 autres.
+- Reprise au prochain passage : première fiche après `gerald-badan`.
+
+**Actions humaines requises**
+- Inchangées (cf. 09.12) : validation des textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour.
