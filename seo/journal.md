@@ -826,3 +826,23 @@
 
 **Actions humaines requises**
 - Inchangées (cf. 09.12) : validation des textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour.
+
+## 2026-12-11
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- Aucun commit de l'éditeur depuis hier. Consignes inchangées.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis.
+- Audit SEO (script recréé, l'ancien dossier temporaire ayant été effacé) : 2019 pages indexables = 2019 URL du sitemap, 40 en noindex ; 0 titre ni description en double ; 0 page orpheline ; 0 image sans alt ni dimensions ; JSON-LD valide partout. Titres > 70 car. : 361 (titres réels des articles) ; descriptions < 70 car. : 22 (le nouveau script ne compte que les pages indexables, d'où 22 au lieu de 24).
+
+**Correction faite**
+- Aucune (points restants hors autonomie). Seul le journal est commité.
+
+**Rotation sites d'entreprises — 2e tour** (30 fiches de `getag` à `heiniger-cables`)
+- En panne : aucune.
+- Non vérifiables : gil-sertissage, gilbert-petit-jean, giroud, gmg-composants, gn-wuthrich, greub-machines, gymnase-francais-de-bienne (domaines résolus, « connection reset » du proxy de la session) ; griffes-consulting (certificat non valable pour www.griffes.ch, 503 en http via le proxy : à vérifier dans un navigateur) ; groupe-e (403, blocage des robots).
+- OK (200) : 14. Sans lien publié : 7.
+- Reprise au prochain passage : première fiche après `heiniger-cables`.
+
+**Actions humaines requises**
+- Inchangées (cf. 09.12) : validation des textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour.
