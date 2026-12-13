@@ -868,3 +868,25 @@
 
 **Actions humaines requises**
 - Inchangées (cf. 09.12), plus deux liens proposés ci-dessus (HEFP, HIV Biel-Jura) : validation des textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour.
+
+## 2026-12-13
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- Aucun commit de l'éditeur depuis hier. Consignes inchangées.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis.
+- Audit SEO : inchangé (0 doublon, 0 orpheline, sitemap = pages indexables ; titres > 70 car. 361, descriptions < 70 car. 22).
+
+**Correction faite**
+- Aucune (points restants hors autonomie). Seul le journal est commité.
+
+**Rotation sites d'entreprises — 2e tour** (30 fiches de `implenia-suisse` à `kessler`)
+- En panne (déjà connues, rien de nouveau) :
+  - inselspital-universitatsklinik-hno : hno.insel.ch inexistant (NXDOMAIN) ; dans la liste des institutions publiques depuis le 1er tour.
+  - jp-muller : jpmuellerag.ch inexistant (NXDOMAIN) ; introuvable au registre (cf. 08.12), non traitée faute de certitude.
+- Non vérifiables : inhotec, institut-suisse-de-therapies-cellulaires, j-baertschi, jean-singer, joseph-bonvallat, juval-horlogerie (domaines résolus, « connection reset » du proxy de la session) ; international-school-of-berne, interprofession-du-gruyere (403, blocage des robots).
+- OK (200) : 15. Sans lien publié : 5.
+- Reprise au prochain passage : première fiche après `kessler`.
+
+**Actions humaines requises**
+- Inchangées (cf. 12.12) : validation des textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour (dont HEFP et HIV Biel-Jura).
