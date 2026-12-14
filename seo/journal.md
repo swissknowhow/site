@@ -890,3 +890,23 @@
 
 **Actions humaines requises**
 - Inchangées (cf. 12.12) : validation des textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour (dont HEFP et HIV Biel-Jura).
+
+## 2026-12-14
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- Aucun commit de l'éditeur depuis hier. Consignes inchangées.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis.
+- Audit SEO : inchangé (0 doublon, 0 orpheline, sitemap = pages indexables ; titres > 70 car. 361, descriptions < 70 car. 22).
+
+**Correction faite**
+- Aucune (points restants hors autonomie). Seul le journal est commité.
+
+**Rotation sites d'entreprises — 2e tour** (30 fiches de `kif-parechoc` à `mairie-de-pontarlier`)
+- En panne (déjà connue) : le-futur-du-cadran (domaine inexistant, NXDOMAIN) ; introuvable au registre (cf. 08.12), non traitée faute de certitude.
+- Non vérifiables : laboroute (certificat non valable pour www), lhc-lausanne-hospitality-consulting (échec de la négociation TLS) — à vérifier dans un navigateur ; la-cible, ligues-de-sante-du-canton-de-fribourg, luzi (« connection reset » du proxy de la session) ; lausanne-tourisme (403).
+- OK (200) : 16. Sans lien publié : 7.
+- Reprise au prochain passage : première fiche après `mairie-de-pontarlier`.
+
+**Actions humaines requises**
+- Inchangées (cf. 12.12) : validation des textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour (dont HEFP et HIV Biel-Jura).
