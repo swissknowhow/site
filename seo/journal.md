@@ -910,3 +910,26 @@
 
 **Actions humaines requises**
 - Inchangées (cf. 12.12) : validation des textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour (dont HEFP et HIV Biel-Jura).
+
+## 2026-12-15
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- Aucun commit de l'éditeur depuis hier. Consignes inchangées.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis.
+- Audit SEO : inchangé (0 doublon, 0 orpheline, sitemap = pages indexables ; titres > 70 car. 361, descriptions < 70 car. 22).
+
+**Correction faite**
+- Aucune. Seul le journal est commité.
+
+**Rotation sites d'entreprises — 2e tour** (30 fiches de `maitre-freres` à `monnay-electricite`)
+- En panne :
+  - **merusa (nouveau)** : merusa.ch n'existe plus (NXDOMAIN ; le domaine résolvait encore au 1er tour). Zefix : Mérusa SA, Brügg (CHE-457.526.750), radiée après fusion avec Blösch AG, Grenchen (CHE-101.482.932, active) — FOSC du 20.06.2016. Ne pas confondre avec MERUSA AG in Liquidation, Riedholz (ex-Occafit AG, sans lien). **Proposition** (même traitement que les 18 fiches du 08.12, à valider) : `website:""` et notice « Société radiée du registre du commerce le 20.06.2016 après fusion avec Blösch AG (Grenchen). Les coordonnées ci-dessous sont celles publiées dans le magazine. » — non appliquée, la modification des données d'entreprise est hors autonomie.
+  - minnovarc : minnovarc.eu inexistant (NXDOMAIN), déjà connu ; introuvable au registre (cf. 08.12).
+- Non vérifiables : mecanor, meco, metafil-lagirolle (erreur TLS / certificat non valable pour www) — à vérifier dans un navigateur ; maitre-freres, matthey-decolletages, mawi-marcionelli-winkler-partners, medileg, mercier, meylan-freres, mlv (« connection reset » du proxy de la session) ; meyrincentre (406, blocage des robots).
+- OK (200) : 15. Sans lien publié : 2.
+- Reprise au prochain passage : première fiche après `monnay-electricite`.
+
+**Actions humaines requises**
+- Valider la notice Mérusa ci-dessus.
+- Inchangées (cf. 12.12) : validation des textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour (dont HEFP et HIV Biel-Jura).
