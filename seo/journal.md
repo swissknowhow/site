@@ -933,3 +933,23 @@
 **Actions humaines requises**
 - Valider la notice Mérusa ci-dessus.
 - Inchangées (cf. 12.12) : validation des textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour (dont HEFP et HIV Biel-Jura).
+
+## 2026-12-16
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- Aucun commit de l'éditeur depuis hier. Consignes inchangées.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis.
+- Audit SEO : inchangé (0 doublon, 0 orpheline, sitemap = pages indexables ; titres > 70 car. 361, descriptions < 70 car. 22).
+
+**Correction faite**
+- Aucune (points restants hors autonomie). Seul le journal est commité.
+
+**Rotation sites d'entreprises — 2e tour** (30 fiches de `monnier` à `ofrou`)
+- En panne (déjà connue) : my-private-care (myprivatecare.ch inexistant, NXDOMAIN) ; société active à Carouge (cf. 01.12), site à retrouver.
+- Non vérifiables : mpm-facility-services, norbert, novigenix (« connection reset » du proxy de la session).
+- OK (200) : 21 (dont monod-piguet-associes et neuenschwander-composants-horlogers au 2e essai). Sans lien publié : 5.
+- Reprise au prochain passage : première fiche après `ofrou`.
+
+**Actions humaines requises**
+- Inchangées (cf. 15.12) : notice Mérusa à valider ; textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour.
