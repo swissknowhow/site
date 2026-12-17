@@ -953,3 +953,26 @@
 
 **Actions humaines requises**
 - Inchangées (cf. 15.12) : notice Mérusa à valider ; textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour.
+
+## 2026-12-17
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- Aucun commit de l'éditeur depuis hier. Consignes inchangées.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis.
+- Audit SEO : inchangé (0 doublon, 0 orpheline, sitemap = pages indexables ; titres > 70 car. 361, descriptions < 70 car. 22).
+
+**Correction faite**
+- Aucune (points restants hors autonomie). Seul le journal est commité.
+
+**Rotation sites d'entreprises — 2e tour** (30 fiches de `online-automation` à `prefecture-biel-bienne`)
+- En panne (toutes déjà connues, cf. 1er tour) :
+  - posalux : www.posalux.com/site/fr → 404 ; la page d'accueil www.posalux.com répond (lien à remplacer).
+  - poyry-schweiz : www.poyry.ch → 404 ; société renommée AFRY Schweiz AG, active (lien à remplacer).
+  - prefecture-biel-bienne : www.jgk.be.ch inexistant (NXDOMAIN) ; page officielle à retrouver.
+- Non vérifiables : pesa (certificat auto-signé) — à vérifier dans un navigateur ; orphanet-suisse, online-automation, pibor-iso, pierre-bercher, pillet-geotechnique, polissages-gautier, poseidon-engineering (« connection reset » du proxy de la session) ; orion-protection-juridique (400 aux robots), osc-organizzazione-sociopsichiatrica-cantonale (403, ti.ch).
+- OK (200) : 10 (dont polirapid-swiss au 2e essai). Sans lien publié : 7.
+- Reprise au prochain passage : première fiche après `prefecture-biel-bienne`.
+
+**Actions humaines requises**
+- Inchangées (cf. 15.12) : notice Mérusa à valider ; textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour (Posalux, AFRY et préfectures compris).
