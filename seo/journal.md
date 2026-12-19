@@ -999,3 +999,23 @@
 **Actions humaines requises**
 - Valider le lien Queloz (quelozsa.ch).
 - Inchangées (cf. 15.12) : notice Mérusa à valider ; textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour.
+
+## 2026-12-19
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- Aucun commit de l'éditeur depuis hier. Consignes inchangées.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis.
+- Audit SEO : inchangé (0 doublon, 0 orpheline, sitemap = pages indexables ; titres > 70 car. 361, descriptions < 70 car. 22).
+
+**Correction faite**
+- Aucune (points restants hors autonomie). Seul le journal est commité.
+
+**Rotation sites d'entreprises — 2e tour** (30 fiches de `reve-immob` à `schuldirektion-stadt-solothurn`)
+- En panne (déjà connue) : rofin-lasag (rofin-lasag.ch inexistant, NXDOMAIN) ; société renommée COHERENT Switzerland AG, active (lien à remplacer, cf. 01.12).
+- Non vérifiables : rudolf-brugger, schmidt-technology (« connection reset » du proxy de la session) ; ryf, sbb-infrastruktur-region-mitte (403).
+- OK (200) : 20 (dont reve-immob, sabato-group et santesuisse au 2e essai). Sans lien publié : 5.
+- Reprise au prochain passage : première fiche après `schuldirektion-stadt-solothurn`.
+
+**Actions humaines requises**
+- Inchangées (cf. 18.12) : lien Queloz (quelozsa.ch) et notice Mérusa à valider ; textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour.
