@@ -1039,3 +1039,24 @@
 
 **Actions humaines requises**
 - Inchangées (cf. 18.12) : lien Queloz (quelozsa.ch) et notice Mérusa à valider ; textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour.
+
+## 2026-12-21
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- Aucun commit de l'éditeur depuis hier. Consignes inchangées.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis.
+- Audit SEO : inchangé (0 doublon, 0 orpheline, sitemap = pages indexables ; titres > 70 car. 361, descriptions < 70 car. 22).
+
+**Correction faite**
+- Aucune (points restants hors autonomie). Seul le journal est commité.
+
+**Rotation sites d'entreprises — 2e tour** (30 fiches de `spalu` à `suvema`)
+- En panne (déjà connue) : stadtentwicklung-winterthur (sous-domaine inexistant ; service intégré à stadt.winterthur.ch, cf. 1er tour).
+- Pas une panne : suvema — www.suvema.ch redirige vers /fr ou /en, qui répondent 404, mais /de répond 200 : site actif, erreur de redirection côté société. Lien publié correct, rien à changer.
+- Non vérifiables : sta-calderari, stadt-biel, stadt-zuerich-praesidialdepartement, stadtentwicklung-stadt-zuerich, stila (« connection reset » du proxy de la session).
+- OK (200) : 22. Sans lien publié : 1.
+- Reprise au prochain passage : première fiche après `suvema`.
+
+**Actions humaines requises**
+- Inchangées (cf. 18.12) : lien Queloz (quelozsa.ch) et notice Mérusa à valider ; textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour.
