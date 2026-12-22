@@ -1060,3 +1060,24 @@
 
 **Actions humaines requises**
 - Inchangées (cf. 18.12) : lien Queloz (quelozsa.ch) et notice Mérusa à valider ; textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour.
+
+## 2026-12-22
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- Aucun commit de l'éditeur depuis hier. Consignes inchangées.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis.
+- Audit SEO : inchangé (0 doublon, 0 orpheline, sitemap = pages indexables ; titres > 70 car. 361, descriptions < 70 car. 22).
+
+**Correction faite**
+- Aucune (points restants hors autonomie). Seul le journal est commité.
+
+**Rotation sites d'entreprises — 2e tour** (30 fiches de `swi` à `timsaph`)
+- En panne :
+  - **tiefbauamt-stadt-bern (précisé)** : www.bern.ch/tiefbauamt → 404 (au 1er tour, seulement « non vérifiable »). Le site bern.ch est en ligne ; nouvelle page probable : https://www.bern.ch/politik-und-verwaltung/stadtverwaltung/tvs/tiefbau (200). Administration, pas de recherche Zefix. À ajouter aux liens d'institutions publiques à mettre à jour.
+- Non vérifiables : swiss-stem-cell-bank (certificat non valable pour www.stembank.ch) — à vérifier dans un navigateur ; swisscreativelab (525, erreur du serveur, comme au 1er tour) ; timcal, technoformage (« connection reset » du proxy de la session) ; technofinish (403).
+- OK (200) : 21. Sans lien publié : 3.
+- Reprise au prochain passage : première fiche après `timsaph`.
+
+**Actions humaines requises**
+- Inchangées (cf. 18.12) : lien Queloz (quelozsa.ch) et notice Mérusa à valider ; textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour (dont Tiefbauamt Bern).
