@@ -1081,3 +1081,23 @@
 
 **Actions humaines requises**
 - Inchangées (cf. 18.12) : lien Queloz (quelozsa.ch) et notice Mérusa à valider ; textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour (dont Tiefbauamt Bern).
+
+## 2026-12-23
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- Aucun commit de l'éditeur depuis hier. Consignes inchangées.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis.
+- Audit SEO : inchangé (0 doublon, 0 orpheline, sitemap = pages indexables ; titres > 70 car. 361, descriptions < 70 car. 22).
+
+**Correction faite**
+- Aucune (points restants hors autonomie). Seul le journal est commité.
+
+**Rotation sites d'entreprises — 2e tour** (30 fiches de `tl-transports-publics` à `universite-de-neuchatel`)
+- En panne (déjà connue) : turbomach (turbomach.com inexistant, NXDOMAIN) ; société devenue Solar Turbines, active (lien à remplacer, cf. 1er tour).
+- Non vérifiables : ugo-bassi (503, serveur indisponible), transn, tornier (erreur de connexion du proxy de la session) ; ufficio-sviluppo-economico-ticino (ti.ch), unitec et universite-de-geneve-faculte-de-medecine (unige.ch) : 403, blocage des robots.
+- OK (200) : 19. Sans lien publié : 4.
+- Reprise au prochain passage : première fiche après `universite-de-neuchatel`.
+
+**Actions humaines requises**
+- Inchangées (cf. 22.12) : lien Queloz (quelozsa.ch) et notice Mérusa à valider ; textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour.
