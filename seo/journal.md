@@ -1121,3 +1121,27 @@
 
 **Actions humaines requises**
 - Inchangées (cf. 22.12) : lien Queloz (quelozsa.ch) et notice Mérusa à valider ; textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour.
+
+## 2026-12-25
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- Aucun commit de l'éditeur depuis hier. Consignes inchangées.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis.
+- Audit SEO : inchangé (0 doublon, 0 orpheline, sitemap = pages indexables ; titres > 70 car. 361, descriptions < 70 car. 22).
+
+**Correction faite**
+- Aucune (points restants hors autonomie). Seul le journal est commité.
+
+**Rotation sites d'entreprises — 2e tour, fin** (27 dernières fiches, de `vitalrh` à `zurich-assurances-agence-fribourg`)
+- En panne (toutes déjà connues, cf. 1er tour) : volkswirtschaftsdirektion-kanton-bern (vol.be.ch inexistant), wag-watches-art-gallery (wag-geneva.org inexistant), wonderware (404, marque reprise par AVEVA).
+- Non vérifiables : volkswirtschaftsdirektion-kanton-zurich (certificat non valable pour www.vd.zh.ch), wvo-oberaargau (certificat expiré côté site) — à vérifier dans un navigateur ; waeber-hms, witech, ynovatec, zurcher-freres, zimmerli (« connection reset » du proxy de la session).
+- OK (200) : 16 (dont voh au 2e essai). Sans lien publié : 1.
+
+**Bilan du 2e tour** (toutes les fiches, du 01.12 au 25.12)
+- Nouveaux constats par rapport au 1er tour : Mérusa (radiée après fusion avec Blösch AG, notice proposée), Queloz (site actif sans « www » : quelozsa.ch), IFFP devenu HEFP (hefp.swiss), HIV Biel-Seeland devenue Biel-Jura, Tiefbauamt Bern (nouvelle page bern.ch). Les autres liens morts étaient tous déjà connus.
+- Le proxy de la session coupe une part importante des connexions (souvent 20 à 30 % des sites par lot) : ces sites restent « non vérifiables », pas « en panne ».
+- 3e tour : reprise au prochain passage à la première fiche (`2b8`).
+
+**Actions humaines requises**
+- Inchangées (cf. 22.12) : lien Queloz (quelozsa.ch) et notice Mérusa à valider ; textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour.
