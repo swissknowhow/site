@@ -1205,3 +1205,27 @@
 
 **Actions humaines requises**
 - Inchangées (cf. 25.12) : lien Queloz (quelozsa.ch) et notice Mérusa à valider ; textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour.
+
+## 2026-12-29
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- Aucun commit de l'éditeur depuis hier. Consignes inchangées.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis.
+- Audit SEO : inchangé (0 doublon, 0 orpheline, sitemap = pages indexables ; titres > 70 car. 361, descriptions < 70 car. 22).
+
+**Correction faite**
+- Aucune (points restants hors autonomie). Seul le journal est commité.
+
+**Rotation sites d'entreprises — 3e tour** (30 fiches de `beco-precision` à `caisse-avs-vaud`)
+- En panne : aucune.
+- Éclaircis (non vérifiables aux deux premiers tours, certificat non valable pour le « www ») :
+  - brain-and-behaviour-laboratory : bbl.unige.ch sans « www » existe (403 aux robots, comme le reste d'unige.ch) ; lien proposé https://bbl.unige.ch/.
+  - brasport : www.brasport.com redirige vers brasport.ch ; site actif, lien proposé https://brasport.ch/.
+  - bryek-horlogerie : http://www.bryek.ch/ répond 200 (le certificat https ne couvre pas le domaine) ; site actif, lien publié utilisable en http.
+- Non vérifiables : bm-entreprise-du-batiment, bugnion (« connection reset » du proxy de la session) ; bergauer (403).
+- OK (200) : 16. Sans lien publié : 8.
+- Reprise au prochain passage : première fiche après `caisse-avs-vaud`.
+
+**Actions humaines requises**
+- Inchangées (cf. 25.12) : lien Queloz (quelozsa.ch) et notice Mérusa à valider ; textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour (plus bbl.unige.ch et brasport.ch, ci-dessus).
