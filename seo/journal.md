@@ -1229,3 +1229,24 @@
 
 **Actions humaines requises**
 - Inchangées (cf. 25.12) : lien Queloz (quelozsa.ch) et notice Mérusa à valider ; textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour (plus bbl.unige.ch et brasport.ch, ci-dessus).
+
+## 2026-12-30
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- Aucun commit de l'éditeur depuis hier. Consignes inchangées.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis.
+- Audit SEO : inchangé (0 doublon, 0 orpheline, sitemap = pages indexables ; titres > 70 car. 361, descriptions < 70 car. 22).
+
+**Correction faite**
+- Aucune (points restants hors autonomie). Seul le journal est commité.
+
+**Rotation sites d'entreprises — 3e tour** (30 fiches de `caisse-des-medecins` à `chabloz-partenaires`)
+- En panne (toutes déjà connues, cf. 13.11) : canton-de-vaud-affaires-exterieures (vd.ch → 404), ceff-industrie (404, www.ceff.ch en ligne), cett-heig-vd (404, www.heig-vd.ch en ligne), centre-laser-victor-hugo (operation-presbytie.com inexistant ; introuvable au registre).
+- Éclairci : casabat — http://www.casabat.ch/ répond 200 (le certificat https ne couvre pas le domaine) ; site actif, lien publié utilisable en http.
+- Non vérifiables : celio-costruzioni (500 côté serveur, comme aux deux premiers tours) ; cff-infrastructure-region-sud, cff-leman-2030 (403).
+- OK (200) : 16. Sans lien publié : 6.
+- Reprise au prochain passage : première fiche après `chabloz-partenaires`.
+
+**Actions humaines requises**
+- Inchangées (cf. 29.12) : lien Queloz (quelozsa.ch) et notice Mérusa à valider ; textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour.
