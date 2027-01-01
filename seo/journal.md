@@ -1270,3 +1270,23 @@
 
 **Actions humaines requises**
 - Inchangées (cf. 29.12) : lien Queloz (quelozsa.ch) et notice Mérusa à valider ; textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour.
+
+## 2027-01-01
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200. Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- Aucun commit de l'éditeur depuis hier. Consignes inchangées.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : `security.txt` (date), remis ; **2020 pages modifiées**, toutes par la même ligne : l'année du pied de page passe de « © 2026 » à « © 2027 » (calculée par le générateur, `new Date().getFullYear()`). Vérifié : aucune autre différence.
+- Audit SEO : inchangé (0 doublon, 0 orpheline, sitemap = pages indexables ; titres > 70 car. 361, descriptions < 70 car. 22).
+
+**Correction faite**
+- Publication des pages régénérées avec l'année 2027 dans le pied de page (sortie du générateur, aucune modification de contenu ni de code).
+
+**Rotation sites d'entreprises — 3e tour** (30 fiches de `composites-busch` à `d-tec-dubois`)
+- En panne : aucune.
+- Non vérifiables (les mêmes sites de l'Arc jurassien qu'aux deux premiers tours) : cornu-cie, ctm-centre-de-technologies-microtechniques (certificat non valable pour www ; CTM répond 503 en http), corum (chaîne de certificat incomplète), d-tec-dubois (protocole TLS trop ancien), cyberis (502 du proxy), cronal (« connection reset »). À vérifier une fois dans un navigateur : leurs certificats semblent réellement défectueux côté serveur.
+- OK (200) : 19. Sans lien publié : 5.
+- Reprise au prochain passage : première fiche après `d-tec-dubois`.
+
+**Actions humaines requises**
+- Inchangées (cf. 29.12) : lien Queloz (quelozsa.ch) et notice Mérusa à valider ; textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour.
