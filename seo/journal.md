@@ -1290,3 +1290,24 @@
 
 **Actions humaines requises**
 - Inchangées (cf. 29.12) : lien Queloz (quelozsa.ch) et notice Mérusa à valider ; textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour.
+
+## 2027-01-02
+
+**Contrôles**
+- https://swissknowhow.ch/, /sitemap.xml, /robots.txt : 200 ; le pied de page en ligne affiche bien « © 2027 ». Sitemap : 2019 URL ; 20 URL tirées au hasard : 20 × 200.
+- Aucun commit de l'éditeur depuis hier. Consignes inchangées.
+- `node tools/build.mjs` + `check_site.py` : 2059 pages, 0 lien cassé, 0 valeur vide. `git status` : seul `security.txt` (date), remis.
+- Audit SEO : inchangé (0 doublon, 0 orpheline, sitemap = pages indexables ; titres > 70 car. 361, descriptions < 70 car. 22).
+
+**Correction faite**
+- Aucune (points restants hors autonomie). Seul le journal est commité.
+
+**Rotation sites d'entreprises — 3e tour** (30 fiches de `dale-geneve` à `dm-surfaces`)
+- En panne (toutes déjà connues) : departement-de-medecine-genetique-et-developpement-unige (medgen.unige.ch inexistant), departement-de-physiologie-unil (404), departement-economie-sport-vaud et dgmr-vaud (liens vd.ch → 404).
+- Éclairci : demhosa — http://www.demhosa.ch/ redirige vers www.incabloc.ch (200). Cohérent avec la fiche (« département d'Incabloc SA ») ; les anciennes sociétés Demhosa SA sont radiées, mais l'activité continue chez Incabloc. Lien publié utilisable ; le remplacer par incabloc.ch serait plus propre (à valider).
+- Non vérifiables : darwin-airline (406 ; société en faillite, déjà signalée), decors-guilloches (500) et dm-surfaces (503) côté serveur ; departement-chemie-universitat-basel (« connection reset » du proxy de la session).
+- OK (200) : 12. Sans lien publié : 9.
+- Reprise au prochain passage : première fiche après `dm-surfaces`.
+
+**Actions humaines requises**
+- Inchangées (cf. 29.12) : lien Queloz (quelozsa.ch) et notice Mérusa à valider ; textes d'introduction des thèmes ; liens des sociétés actives et des institutions publiques à mettre à jour.
